@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Valentine 💖</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            color: #fff;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 20px;
+            display: inline-block;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h1 {
+            font-size: 40px;
+        }
+        p {
+            font-size: 20px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 25px;
+            background-color: #ff4b5c;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #ff1e3c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Hey My Love ❤️</h1>
+        <p>
+            You make my days brighter, my smiles wider,<br>
+            and my heart happier 💕
+        </p>
+        <p>
+            Every moment with you feels special,<br>
+            but today I want to ask you something important 🌹
+        </p>
+
+        <h2>Will you be my Valentine? 💖</h2>
+
+        <button onclick="yesClicked()">Yes 😍</button>
+    </div>
+
+    <script>
+        function yesClicked() {
+            alert("YAY! 💕 I love you so much 🥰 Happy Valentine’s Day!");
+        }
+    </script>
+
+</body>
+</html>
